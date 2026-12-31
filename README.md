@@ -31,7 +31,6 @@ flowchart LR
     F -->|"Rotor Angle (θ_e)"| G
     F -.->|"Rotor Angle (θ_e)"| E
 
-### Part 2 (Sections 3 through 7 — paste right underneath Part 1)
 ```markdown
 ---
 
