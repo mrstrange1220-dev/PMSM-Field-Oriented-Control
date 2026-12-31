@@ -18,7 +18,7 @@ Field-Oriented Control (vector control) decouples the stator current of a PMSM i
 
 ## 2. Control Architecture (With Speed & Current Feedback)
 
-```mermaid
+
 flowchart LR
     A["Speed Reference<br/>ω*"] --> B["Speed Error<br/>(ω* − ω)"]
     B --> C["Speed PI<br/>Controller"]
