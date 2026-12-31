@@ -30,7 +30,7 @@ flowchart LR
     F -->|"Rotor Speed (ω)"| B
     F -->|"Rotor Angle (θ_e)"| G
     F -.->|"Rotor Angle (θ_e)"| E
-
+```
 ```markdown
 ---
 
@@ -102,3 +102,4 @@ Screenshots of the Simulink block diagram and output waveforms are stored in the
 
 ## 7. License
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+```
