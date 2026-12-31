@@ -18,7 +18,7 @@ Field-Oriented Control (vector control) decouples the stator current of a PMSM i
 
 ## 2. Control Architecture (With Speed & Current Feedback)
 
-
+```mermaid
 flowchart LR
     A["Speed Reference<br/>ω*"] --> B["Speed Error<br/>(ω* − ω)"]
     B --> C["Speed PI<br/>Controller"]
@@ -30,8 +30,8 @@ flowchart LR
     F -->|"Rotor Speed (ω)"| B
     F -->|"Rotor Angle (θ_e)"| G
     F -.->|"Rotor Angle (θ_e)"| E
+
 ```
-```markdown
 ---
 
 ## 3. Repository Structure
@@ -101,5 +101,4 @@ Screenshots of the Simulink block diagram and output waveforms are stored in the
 ---
 
 ## 7. License
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-```
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details. correct it
