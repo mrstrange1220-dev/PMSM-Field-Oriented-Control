@@ -1,0 +1,15 @@
+# Simulink cache and generated code
+*.slxc
+*.autosave
+*.asv
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+
+# Compiled MEX files
+*.mex*
+
+# Logs and temporary files
+*.log
+*.bak
+*.tmp
